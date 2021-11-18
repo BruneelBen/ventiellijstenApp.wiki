@@ -1,4 +1,4 @@
 Here's a little tutorial.
 
-* [[test]](How to use the app)
-* [[How to setting up the export]]
+* [[explanation how to use the app|How to use the app]]
+* [[how to change settings of the export]]
